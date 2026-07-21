@@ -86,7 +86,7 @@
     "react-dom": "^18.2.0",
     "typescript": "^5.9.2",
     "vite": "^7.1.12",
-    "vite-plugin-dts": "^4.3.0"
+    "vite-plugin-dts": "^5.0.3"
   }
 }
 
